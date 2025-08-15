@@ -1,0 +1,31 @@
+name: ptp_camera_plugin
+description: A Flutter plugin for remote control and image transfer of DSLR cameras via PTP protocol.
+version: 2.0.0
+
+homepage: https://github.com/your-username/ptp_camera_plugin
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pigeon: ^13.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: PtpCameraPlugin
+
+# Pigeon configuration
+pigeon:
+  input: pigeons/messages.dart
+  dart_out: lib/messages.g.dart
+  swift_out: ios/Classes/Messages.g.swift
